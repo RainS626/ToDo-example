@@ -1,4 +1,13 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: lightblue;
+  background-color: rgb(53, 162, 198);
+}
+li {
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.completada {
+  text-decoration: line-through;
+  color: gray;
 }
